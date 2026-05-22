@@ -1,0 +1,7 @@
+name: building the Rate Limiter Package 
+
+
+on:
+  push:
+    branches: ["master"]
+
